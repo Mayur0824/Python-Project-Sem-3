@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20250629-0391",
+  "timestamp": "2025-07-04 07:42:11",
+  "symptoms": {
+    "eating_behavior": "less",
+    "water_intake": "normal",
+    "bad_smell": "none",
+    "vomiting": "after eating",
+    "stool_condition": "diarrhea",
+    "stomach_state": "bloated",
+    "mouth_injury": "yes",
+    "ingestion_history": "no"
+  },
+  "image_path": "images/case_0391.jpg",
+  "predicted_diagnosis": "Gastrointestinal Issue",
+  "confidence_score": "95%"
+}

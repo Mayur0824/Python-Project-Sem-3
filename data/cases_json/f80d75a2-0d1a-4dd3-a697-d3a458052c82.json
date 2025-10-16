@@ -1,0 +1,15 @@
+{
+  "case_id": "f80d75a2-0d1a-4dd3-a697-d3a458052c82",
+  "timestamp": "2025-07-04 08:21:47",
+  "description": "My dog has been vomiting frequently for the past three days, and there\u2019s blood in the vomit. He also has watery diarrhea for the same period. He seems uncomfortable after eating but is still somewhat active",
+  "answers": {
+    "How long has your dog been vomiting? (less than a day, 1-2 days, more than 2 days)": "more than 2 days",
+    "Is there blood in the vomit? (yes, no, not sure)": "yes",
+    "How long has your dog had diarrhea? (less than a day, 1-2 days, more than 2 days)": "more than 2 days",
+    "Is the stool watery or bloody? (watery, bloody, not sure)": "watery",
+    "Has your dog been vaccinated recently? (yes, no, not sure)": "yes"
+  },
+  "diagnosis": "Gastrointestinal Issue",
+  "confidence": "40.00%",
+  "image_path": "data/images/f80d75a2-0d1a-4dd3-a697-d3a458052c82.jpg"
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20250629-0017",
+  "timestamp": "2025-07-04 07:42:10",
+  "symptoms": {
+    "eating_behavior": "overeating",
+    "water_intake": "more",
+    "bad_smell": "none",
+    "vomiting": "once",
+    "stool_condition": "bloody",
+    "stomach_state": "normal",
+    "mouth_injury": "yes",
+    "ingestion_history": "bones"
+  },
+  "image_path": "images/case_0017.jpg",
+  "predicted_diagnosis": "Gastrointestinal Issue",
+  "confidence_score": "88%"
+}

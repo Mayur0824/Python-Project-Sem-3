@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20250629-0488",
+  "timestamp": "2025-07-04 07:42:11",
+  "symptoms": {
+    "eating_behavior": "normal",
+    "water_intake": "less",
+    "bad_smell": "body",
+    "vomiting": "no",
+    "stool_condition": "hard",
+    "stomach_state": "normal",
+    "mouth_injury": "no",
+    "ingestion_history": "unknown"
+  },
+  "image_path": "images/case_0488.jpg",
+  "predicted_diagnosis": "Healthy",
+  "confidence_score": "92%"
+}

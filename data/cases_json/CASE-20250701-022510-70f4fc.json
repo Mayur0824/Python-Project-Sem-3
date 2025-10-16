@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20250701-022510-70f4fc",
+  "timestamp": "2025-07-01 02:25:10",
+  "symptoms": {
+    "eating_behavior": "normal",
+    "water_intake": "more",
+    "bad_smell": "none",
+    "vomiting": "frequent",
+    "stool_condition": "normal",
+    "stomach_state": "bloated",
+    "mouth_injury": "no",
+    "ingestion_history": "bones"
+  },
+  "image_path": "data/images/CASE-20250701-022510-70f4fc.jpg",
+  "predicted_diagnosis": "Obstruction (Foreign Body)",
+  "confidence_score": "83.00%"
+}

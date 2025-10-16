@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20250629-0416",
+  "timestamp": "2025-07-04 07:42:11",
+  "symptoms": {
+    "eating_behavior": "less",
+    "water_intake": "less",
+    "bad_smell": "mouth",
+    "vomiting": "no",
+    "stool_condition": "diarrhea",
+    "stomach_state": "gurgling",
+    "mouth_injury": "bleeding",
+    "ingestion_history": "bones"
+  },
+  "image_path": "images/case_0416.jpg",
+  "predicted_diagnosis": "Oral Injury",
+  "confidence_score": "97%"
+}

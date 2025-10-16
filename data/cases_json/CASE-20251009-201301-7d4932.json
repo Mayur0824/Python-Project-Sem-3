@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20251009-201301-7d4932",
+  "timestamp": "2025-10-09 20:13:01",
+  "symptoms": {
+    "eating_behavior": "less",
+    "water_intake": "more",
+    "bad_smell": "mouth",
+    "vomiting": "once",
+    "stool_condition": "normal",
+    "stomach_state": "normal",
+    "mouth_injury": "no",
+    "ingestion_history": "bones"
+  },
+  "image_path": "",
+  "predicted_diagnosis": "Mild Indigestion",
+  "confidence_score": "66.00%"
+}

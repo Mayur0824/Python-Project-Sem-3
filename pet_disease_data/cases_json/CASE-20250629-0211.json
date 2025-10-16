@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20250629-0211",
+  "timestamp": "2025-07-04 07:42:10",
+  "symptoms": {
+    "eating_behavior": "normal",
+    "water_intake": "more",
+    "bad_smell": "mouth",
+    "vomiting": "once",
+    "stool_condition": "normal",
+    "stomach_state": "normal",
+    "mouth_injury": "bleeding",
+    "ingestion_history": "no"
+  },
+  "image_path": "images/case_0211.jpg",
+  "predicted_diagnosis": "Oral Injury",
+  "confidence_score": "97%"
+}

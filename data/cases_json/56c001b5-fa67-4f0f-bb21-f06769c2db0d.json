@@ -1,0 +1,14 @@
+{
+  "case_id": "56c001b5-fa67-4f0f-bb21-f06769c2db0d",
+  "timestamp": "2025-07-04 20:17:45",
+  "description": "Doctor, I noticed my dog suddenly stopped eating properly \u2014 he avoids his food and seems in pain when trying to chew. There\u2019s a really bad smell coming from his mouth, and I saw a bit of blood around his gums this morning. He occasionally whimpers while yawning or opening his mouth wide. I checked and it looks like he has a sore or some kind of wound inside his mouth. He\u2019s otherwise acting normal, drinking water fine, and hasn\u2019t vomited or had any stomach issues. But the mouth problem seems to be bothering him a lot",
+  "answers": {
+    "How long has your dog been vomiting? (less than a day, 1-2 days, more than 2 days)": "less than a day",
+    "Is there blood in the vomit? (yes, no, not sure)": "no",
+    "Has your dog been vaccinated recently? (yes, no, not sure)": "no",
+    "Any changes in diet or environment? (yes, no, not sure)": "no"
+  },
+  "diagnosis": "Healthy",
+  "confidence": "100.00%",
+  "image_path": ""
+}

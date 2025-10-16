@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20251010-091227-412517",
+  "timestamp": "2025-10-10 09:12:27",
+  "symptoms": {
+    "eating_behavior": "not eating",
+    "water_intake": "less",
+    "bad_smell": "body",
+    "vomiting": "once",
+    "stool_condition": "hard",
+    "stomach_state": "tight",
+    "mouth_injury": "bleeding",
+    "ingestion_history": "bones"
+  },
+  "image_path": "",
+  "predicted_diagnosis": "Obstruction (Foreign Body)",
+  "confidence_score": "40.00%"
+}

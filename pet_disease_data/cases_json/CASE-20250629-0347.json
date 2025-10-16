@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20250629-0347",
+  "timestamp": "2025-07-04 07:42:11",
+  "symptoms": {
+    "eating_behavior": "overeating",
+    "water_intake": "normal",
+    "bad_smell": "urine",
+    "vomiting": "after eating",
+    "stool_condition": "normal",
+    "stomach_state": "bloated",
+    "mouth_injury": "ulcer",
+    "ingestion_history": "unknown"
+  },
+  "image_path": "images/case_0347.jpg",
+  "predicted_diagnosis": "Gastrointestinal Issue",
+  "confidence_score": "88%"
+}

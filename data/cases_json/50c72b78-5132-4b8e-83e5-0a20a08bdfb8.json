@@ -1,0 +1,14 @@
+{
+  "case_id": "50c72b78-5132-4b8e-83e5-0a20a08bdfb8",
+  "timestamp": "2025-07-04 20:10:49",
+  "description": "Doctor, my dog hasn\u2019t been eating properly for the last two days \u2014 he barely touches his food. He\u2019s been vomiting a lot, especially after eating, and his stomach looks kind of bloated and makes weird gurgling noises. His poop has been loose and watery, and I think there might have been a bit of blood in it. He\u2019s also been drinking more water than usual. There's a weird smell coming from his mouth, but I haven\u2019t noticed any injuries inside. He hasn\u2019t swallowed anything weird as far as I know. I\u2019m really worried",
+  "answers": {
+    "How long has your dog been vomiting? (less than a day, 1-2 days, more than 2 days)": "more than 2 days",
+    "Is there blood in the vomit? (yes, no, not sure)": "not sure",
+    "Has your dog been vaccinated recently? (yes, no, not sure)": "yes",
+    "Any changes in diet or environment? (yes, no, not sure)": "yes"
+  },
+  "diagnosis": "Healthy",
+  "confidence": "100.00%",
+  "image_path": ""
+}

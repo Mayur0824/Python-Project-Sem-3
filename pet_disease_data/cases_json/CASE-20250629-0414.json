@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20250629-0414",
+  "timestamp": "2025-07-04 07:42:11",
+  "symptoms": {
+    "eating_behavior": "less",
+    "water_intake": "normal",
+    "bad_smell": "none",
+    "vomiting": "once",
+    "stool_condition": "hard",
+    "stomach_state": "bloated",
+    "mouth_injury": "no",
+    "ingestion_history": "no"
+  },
+  "image_path": "images/case_0414.jpg",
+  "predicted_diagnosis": "Mild Indigestion",
+  "confidence_score": "87%"
+}

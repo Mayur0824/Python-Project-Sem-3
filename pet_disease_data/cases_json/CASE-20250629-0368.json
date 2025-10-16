@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20250629-0368",
+  "timestamp": "2025-07-04 07:42:11",
+  "symptoms": {
+    "eating_behavior": "less",
+    "water_intake": "more",
+    "bad_smell": "none",
+    "vomiting": "frequent",
+    "stool_condition": "normal",
+    "stomach_state": "gurgling",
+    "mouth_injury": "no",
+    "ingestion_history": "cloth"
+  },
+  "image_path": "images/case_0368.jpg",
+  "predicted_diagnosis": "Gastrointestinal Issue",
+  "confidence_score": "89%"
+}

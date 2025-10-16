@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20250629-0453",
+  "timestamp": "2025-07-04 07:42:11",
+  "symptoms": {
+    "eating_behavior": "less",
+    "water_intake": "more",
+    "bad_smell": "body",
+    "vomiting": "once",
+    "stool_condition": "diarrhea",
+    "stomach_state": "gurgling",
+    "mouth_injury": "no",
+    "ingestion_history": "plastic"
+  },
+  "image_path": "images/case_0453.jpg",
+  "predicted_diagnosis": "Gastrointestinal Issue",
+  "confidence_score": "90%"
+}

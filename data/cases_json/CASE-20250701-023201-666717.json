@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20250701-023201-666717",
+  "timestamp": "2025-07-01 02:32:01",
+  "symptoms": {
+    "eating_behavior": "normal",
+    "water_intake": "more",
+    "bad_smell": "none",
+    "vomiting": "no",
+    "stool_condition": "hard",
+    "stomach_state": "normal",
+    "mouth_injury": "ulcer",
+    "ingestion_history": "no"
+  },
+  "image_path": "data/images/CASE-20250701-023201-666717.jpg",
+  "predicted_diagnosis": "Healthy",
+  "confidence_score": "89.00%"
+}

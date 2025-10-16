@@ -1,0 +1,8 @@
+eating_behavior,water_intake,bad_smell,vomiting,stool_condition,stomach_state,mouth_injury,ingestion_history,case_id,image_path,predicted_diagnosis,confidence_score
+normal,more,none,frequent,normal,bloated,no,bones,CASE-20250701-022510-70f4fc,data/images/CASE-20250701-022510-70f4fc.jpg,Obstruction (Foreign Body),83.00%
+normal,more,none,no,hard,normal,ulcer,no,CASE-20250701-023201-666717,data/images/CASE-20250701-023201-666717.jpg,Healthy,89.00%
+not eating,normal,none,no,normal,normal,no,no,CASE-20250704-075032-38e189,,Healthy,93.00%
+not eating,more,urine,no,normal,bloated,no,plastic,no,CASE-20250704-080405-580239,data/images/CASE-20250704-080405-580239.jpg,Healthy,60.00%
+less,more,mouth,once,normal,normal,no,bones,CASE-20251009-201301-7d4932,,Mild Indigestion,66.00%
+not eating,less,body,once,hard,tight,bleeding,bones,CASE-20251010-091227-412517,,Obstruction (Foreign Body),40.00%
+less,normal,mouth,frequent,hard,bloated,bleeding,plastic,CASE-20251010-094403-ed256d,,Oral Injury,61.00%

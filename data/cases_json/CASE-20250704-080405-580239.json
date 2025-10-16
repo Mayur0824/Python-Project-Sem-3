@@ -1,0 +1,20 @@
+{
+  "case_id": "CASE-20250704-080405-580239",
+  "timestamp": "2025-07-04 08:04:05",
+  "symptoms": {
+    "eating_behavior": "not eating",
+    "water_intake": "more",
+    "bad_smell": "urine",
+    "vomiting": "no",
+    "stool_condition": "normal",
+    "stomach_state": "bloated",
+    "mouth_injury": "no",
+    "ingestion_history": "plastic"
+  },
+  "follow_up_answers": {
+    "Is your dog acting normally overall?": "no"
+  },
+  "image_path": "data/images/CASE-20250704-080405-580239.jpg",
+  "predicted_diagnosis": "Healthy",
+  "confidence_score": "60.00%"
+}

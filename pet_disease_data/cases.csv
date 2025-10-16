@@ -1,0 +1,501 @@
+case_id,eating_behavior,water_intake,bad_smell,vomiting,stool_condition,stomach_state,mouth_injury,ingestion_history,image_path,predicted_diagnosis,confidence_score
+CASE-20250629-0001,less,normal,none,no,hard,bloated,bleeding,no,images/case_0001.jpg,Mild Indigestion,91%
+CASE-20250629-0002,normal,normal,none,once,diarrhea,bloated,bleeding,no,images/case_0002.jpg,Gastrointestinal Issue,92%
+CASE-20250629-0003,less,less,none,frequent,hard,normal,no,unknown,images/case_0003.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0004,normal,normal,none,no,normal,normal,no,no,images/case_0004.jpg,Healthy,91%
+CASE-20250629-0005,normal,normal,mouth,frequent,normal,normal,no,bones,images/case_0005.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0006,normal,normal,none,no,normal,bloated,no,no,images/case_0006.jpg,Healthy,88%
+CASE-20250629-0007,less,more,mouth,no,diarrhea,bloated,no,no,images/case_0007.jpg,Gastrointestinal Issue,89%
+CASE-20250629-0008,overeating,more,mouth,once,none,tight,no,no,images/case_0008.jpg,Healthy,90%
+CASE-20250629-0009,less,normal,urine,once,hard,normal,no,cloth,images/case_0009.jpg,Mild Indigestion,95%
+CASE-20250629-0010,less,normal,none,once,normal,bloated,bleeding,no,images/case_0010.jpg,Mild Indigestion,88%
+CASE-20250629-0011,overeating,normal,mouth,frequent,none,normal,no,bones,images/case_0011.jpg,Gastrointestinal Issue,94%
+CASE-20250629-0012,normal,normal,urine,once,bloody,tight,no,bones,images/case_0012.jpg,Obstruction (Foreign Body),95%
+CASE-20250629-0013,not eating,more,body,no,normal,normal,no,bones,images/case_0013.jpg,Healthy,96%
+CASE-20250629-0014,normal,more,none,after eating,none,normal,yes,bones,images/case_0014.jpg,Gastrointestinal Issue,87%
+CASE-20250629-0015,less,normal,urine,after eating,bloody,bloated,no,no,images/case_0015.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0016,not eating,less,none,no,none,gurgling,no,no,images/case_0016.jpg,Mild Indigestion,86%
+CASE-20250629-0017,overeating,more,none,once,bloody,normal,yes,bones,images/case_0017.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0018,overeating,more,mouth,frequent,diarrhea,bloated,no,cloth,images/case_0018.jpg,Gastrointestinal Issue,92%
+CASE-20250629-0019,normal,normal,none,once,normal,normal,no,bones,images/case_0019.jpg,Healthy,88%
+CASE-20250629-0020,normal,normal,none,once,normal,bloated,yes,bones,images/case_0020.jpg,Obstruction (Foreign Body),94%
+CASE-20250629-0021,less,normal,mouth,no,normal,bloated,no,no,images/case_0021.jpg,Mild Indigestion,98%
+CASE-20250629-0022,not eating,more,urine,no,diarrhea,normal,bleeding,no,images/case_0022.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0023,less,normal,none,no,none,normal,bleeding,cloth,images/case_0023.jpg,Mild Indigestion,86%
+CASE-20250629-0024,normal,less,body,after eating,bloody,tight,no,no,images/case_0024.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0025,not eating,less,none,no,diarrhea,gurgling,bleeding,no,images/case_0025.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0026,overeating,less,mouth,frequent,normal,normal,ulcer,bones,images/case_0026.jpg,Oral Injury,93%
+CASE-20250629-0027,normal,normal,none,no,bloody,bloated,no,no,images/case_0027.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0028,normal,more,mouth,no,normal,tight,no,bones,images/case_0028.jpg,Obstruction (Foreign Body),94%
+CASE-20250629-0029,normal,more,mouth,no,normal,bloated,no,no,images/case_0029.jpg,Healthy,87%
+CASE-20250629-0030,less,normal,none,frequent,normal,bloated,ulcer,unknown,images/case_0030.jpg,Gastrointestinal Issue,86%
+CASE-20250629-0031,less,more,none,no,normal,normal,no,no,images/case_0031.jpg,Mild Indigestion,93%
+CASE-20250629-0032,not eating,more,urine,once,normal,tight,no,bones,images/case_0032.jpg,Obstruction (Foreign Body),87%
+CASE-20250629-0033,normal,less,body,no,normal,normal,no,bones,images/case_0033.jpg,Healthy,98%
+CASE-20250629-0034,normal,more,body,frequent,normal,normal,no,no,images/case_0034.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0035,normal,less,none,no,hard,bloated,no,unknown,images/case_0035.jpg,Healthy,96%
+CASE-20250629-0036,overeating,more,body,once,normal,normal,no,cloth,images/case_0036.jpg,Healthy,97%
+CASE-20250629-0037,overeating,normal,none,once,hard,normal,yes,cloth,images/case_0037.jpg,Healthy,94%
+CASE-20250629-0038,not eating,less,none,no,hard,normal,no,no,images/case_0038.jpg,Healthy,90%
+CASE-20250629-0039,not eating,normal,mouth,frequent,normal,normal,bleeding,no,images/case_0039.jpg,Oral Injury,85%
+CASE-20250629-0040,not eating,normal,body,no,normal,tight,no,no,images/case_0040.jpg,Healthy,88%
+CASE-20250629-0041,less,normal,none,frequent,normal,bloated,yes,cloth,images/case_0041.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0042,overeating,normal,urine,no,bloody,normal,no,no,images/case_0042.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0043,not eating,normal,urine,no,none,normal,no,no,images/case_0043.jpg,Healthy,93%
+CASE-20250629-0044,overeating,more,mouth,frequent,hard,normal,no,bones,images/case_0044.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0045,less,more,none,after eating,diarrhea,bloated,no,bones,images/case_0045.jpg,Obstruction (Foreign Body),93%
+CASE-20250629-0046,normal,normal,urine,once,none,bloated,no,bones,images/case_0046.jpg,Obstruction (Foreign Body),85%
+CASE-20250629-0047,less,normal,body,once,normal,normal,yes,no,images/case_0047.jpg,Mild Indigestion,97%
+CASE-20250629-0048,overeating,less,none,no,diarrhea,bloated,no,cloth,images/case_0048.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0049,normal,normal,body,no,normal,gurgling,yes,plastic,images/case_0049.jpg,Mild Indigestion,92%
+CASE-20250629-0050,less,more,none,once,diarrhea,normal,yes,no,images/case_0050.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0051,not eating,less,body,no,hard,bloated,no,bones,images/case_0051.jpg,Obstruction (Foreign Body),98%
+CASE-20250629-0052,normal,normal,mouth,once,diarrhea,normal,bleeding,no,images/case_0052.jpg,Oral Injury,98%
+CASE-20250629-0053,not eating,more,body,once,none,tight,no,no,images/case_0053.jpg,Healthy,88%
+CASE-20250629-0054,not eating,normal,body,no,normal,normal,bleeding,no,images/case_0054.jpg,Healthy,90%
+CASE-20250629-0055,less,more,none,no,hard,bloated,no,no,images/case_0055.jpg,Mild Indigestion,93%
+CASE-20250629-0056,less,normal,body,no,hard,gurgling,no,cloth,images/case_0056.jpg,Mild Indigestion,94%
+CASE-20250629-0057,less,normal,none,frequent,none,gurgling,no,plastic,images/case_0057.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0058,not eating,less,mouth,no,diarrhea,normal,yes,plastic,images/case_0058.jpg,Oral Injury,96%
+CASE-20250629-0059,normal,more,none,once,normal,normal,yes,no,images/case_0059.jpg,Healthy,95%
+CASE-20250629-0060,less,less,none,no,normal,bloated,no,cloth,images/case_0060.jpg,Mild Indigestion,89%
+CASE-20250629-0061,not eating,less,none,no,normal,bloated,ulcer,no,images/case_0061.jpg,Healthy,95%
+CASE-20250629-0062,normal,less,none,no,normal,tight,yes,no,images/case_0062.jpg,Healthy,92%
+CASE-20250629-0063,less,more,none,once,hard,normal,yes,plastic,images/case_0063.jpg,Mild Indigestion,86%
+CASE-20250629-0064,not eating,normal,none,once,bloody,bloated,ulcer,no,images/case_0064.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0065,normal,more,body,no,hard,normal,yes,plastic,images/case_0065.jpg,Healthy,97%
+CASE-20250629-0066,overeating,less,none,no,diarrhea,bloated,no,cloth,images/case_0066.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0067,less,normal,none,frequent,diarrhea,normal,no,no,images/case_0067.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0068,normal,less,mouth,no,diarrhea,tight,no,cloth,images/case_0068.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0069,overeating,normal,none,frequent,diarrhea,bloated,no,no,images/case_0069.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0070,normal,normal,body,no,none,bloated,no,no,images/case_0070.jpg,Healthy,88%
+CASE-20250629-0071,normal,more,mouth,frequent,hard,bloated,no,plastic,images/case_0071.jpg,Obstruction (Foreign Body),86%
+CASE-20250629-0072,normal,normal,none,once,diarrhea,bloated,no,unknown,images/case_0072.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0073,less,more,none,no,normal,normal,no,no,images/case_0073.jpg,Mild Indigestion,97%
+CASE-20250629-0074,less,normal,body,no,diarrhea,tight,yes,unknown,images/case_0074.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0075,normal,normal,none,no,diarrhea,normal,ulcer,bones,images/case_0075.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0076,overeating,more,body,no,normal,normal,no,no,images/case_0076.jpg,Healthy,85%
+CASE-20250629-0077,normal,less,none,no,diarrhea,bloated,yes,no,images/case_0077.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0078,less,normal,urine,no,hard,bloated,bleeding,no,images/case_0078.jpg,Mild Indigestion,93%
+CASE-20250629-0079,less,less,none,once,diarrhea,bloated,no,unknown,images/case_0079.jpg,Gastrointestinal Issue,86%
+CASE-20250629-0080,overeating,normal,none,once,normal,normal,no,no,images/case_0080.jpg,Healthy,92%
+CASE-20250629-0081,less,more,none,no,normal,tight,no,no,images/case_0081.jpg,Mild Indigestion,89%
+CASE-20250629-0082,not eating,more,mouth,after eating,diarrhea,bloated,yes,cloth,images/case_0082.jpg,Oral Injury,98%
+CASE-20250629-0083,normal,normal,body,once,none,gurgling,no,no,images/case_0083.jpg,Mild Indigestion,89%
+CASE-20250629-0084,less,less,mouth,no,normal,normal,no,no,images/case_0084.jpg,Mild Indigestion,89%
+CASE-20250629-0085,normal,normal,mouth,frequent,diarrhea,normal,bleeding,cloth,images/case_0085.jpg,Oral Injury,94%
+CASE-20250629-0086,normal,more,mouth,once,bloody,normal,yes,bones,images/case_0086.jpg,Oral Injury,92%
+CASE-20250629-0087,overeating,more,none,no,normal,normal,no,no,images/case_0087.jpg,Healthy,95%
+CASE-20250629-0088,overeating,less,mouth,no,normal,normal,ulcer,no,images/case_0088.jpg,Oral Injury,93%
+CASE-20250629-0089,not eating,normal,body,no,normal,bloated,yes,no,images/case_0089.jpg,Healthy,92%
+CASE-20250629-0090,not eating,normal,mouth,after eating,diarrhea,bloated,no,unknown,images/case_0090.jpg,Gastrointestinal Issue,94%
+CASE-20250629-0091,not eating,more,none,no,diarrhea,normal,bleeding,no,images/case_0091.jpg,Gastrointestinal Issue,86%
+CASE-20250629-0092,less,normal,urine,no,hard,normal,no,no,images/case_0092.jpg,Mild Indigestion,92%
+CASE-20250629-0093,less,normal,urine,once,none,tight,no,plastic,images/case_0093.jpg,Obstruction (Foreign Body),91%
+CASE-20250629-0094,less,less,none,no,hard,tight,yes,bones,images/case_0094.jpg,Obstruction (Foreign Body),98%
+CASE-20250629-0095,normal,more,none,once,diarrhea,bloated,no,no,images/case_0095.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0096,normal,normal,body,no,normal,bloated,ulcer,no,images/case_0096.jpg,Healthy,95%
+CASE-20250629-0097,not eating,more,none,after eating,normal,gurgling,no,no,images/case_0097.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0098,less,more,mouth,frequent,diarrhea,bloated,no,no,images/case_0098.jpg,Gastrointestinal Issue,89%
+CASE-20250629-0099,less,more,mouth,frequent,none,tight,no,no,images/case_0099.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0100,not eating,more,mouth,once,normal,bloated,no,no,images/case_0100.jpg,Healthy,86%
+CASE-20250629-0101,less,normal,mouth,frequent,diarrhea,bloated,ulcer,no,images/case_0101.jpg,Oral Injury,97%
+CASE-20250629-0102,normal,normal,none,no,diarrhea,bloated,no,no,images/case_0102.jpg,Gastrointestinal Issue,94%
+CASE-20250629-0103,not eating,more,none,after eating,normal,bloated,no,no,images/case_0103.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0104,not eating,more,none,once,normal,gurgling,ulcer,no,images/case_0104.jpg,Mild Indigestion,91%
+CASE-20250629-0105,less,more,none,after eating,none,normal,no,no,images/case_0105.jpg,Gastrointestinal Issue,89%
+CASE-20250629-0106,overeating,normal,urine,once,normal,bloated,yes,plastic,images/case_0106.jpg,Obstruction (Foreign Body),85%
+CASE-20250629-0107,overeating,more,body,after eating,hard,normal,bleeding,no,images/case_0107.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0108,less,more,mouth,once,none,bloated,ulcer,bones,images/case_0108.jpg,Oral Injury,89%
+CASE-20250629-0109,not eating,normal,none,no,bloody,normal,no,no,images/case_0109.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0110,less,less,mouth,after eating,none,normal,bleeding,no,images/case_0110.jpg,Oral Injury,97%
+CASE-20250629-0111,normal,less,body,no,normal,tight,no,bones,images/case_0111.jpg,Obstruction (Foreign Body),95%
+CASE-20250629-0112,overeating,less,body,no,hard,normal,yes,no,images/case_0112.jpg,Healthy,95%
+CASE-20250629-0113,not eating,normal,none,once,diarrhea,bloated,no,bones,images/case_0113.jpg,Obstruction (Foreign Body),93%
+CASE-20250629-0114,less,more,mouth,once,diarrhea,bloated,yes,no,images/case_0114.jpg,Oral Injury,85%
+CASE-20250629-0115,overeating,normal,mouth,no,none,normal,no,bones,images/case_0115.jpg,Healthy,96%
+CASE-20250629-0116,less,more,mouth,frequent,none,bloated,bleeding,bones,images/case_0116.jpg,Oral Injury,89%
+CASE-20250629-0117,normal,normal,none,after eating,none,normal,yes,no,images/case_0117.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0118,less,normal,none,no,none,bloated,yes,bones,images/case_0118.jpg,Obstruction (Foreign Body),94%
+CASE-20250629-0119,overeating,normal,none,after eating,hard,normal,bleeding,bones,images/case_0119.jpg,Gastrointestinal Issue,94%
+CASE-20250629-0120,normal,less,none,no,none,normal,bleeding,no,images/case_0120.jpg,Healthy,87%
+CASE-20250629-0121,less,less,none,frequent,normal,normal,bleeding,bones,images/case_0121.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0122,normal,normal,body,once,hard,bloated,bleeding,no,images/case_0122.jpg,Healthy,86%
+CASE-20250629-0123,less,normal,mouth,frequent,none,bloated,no,bones,images/case_0123.jpg,Obstruction (Foreign Body),85%
+CASE-20250629-0124,normal,more,none,once,diarrhea,gurgling,no,no,images/case_0124.jpg,Gastrointestinal Issue,94%
+CASE-20250629-0125,normal,normal,mouth,once,hard,normal,yes,no,images/case_0125.jpg,Oral Injury,93%
+CASE-20250629-0126,less,normal,mouth,frequent,hard,tight,bleeding,no,images/case_0126.jpg,Oral Injury,92%
+CASE-20250629-0127,not eating,normal,body,no,hard,normal,no,no,images/case_0127.jpg,Healthy,87%
+CASE-20250629-0128,less,more,none,no,diarrhea,tight,no,no,images/case_0128.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0129,less,more,none,no,normal,bloated,bleeding,cloth,images/case_0129.jpg,Mild Indigestion,96%
+CASE-20250629-0130,normal,normal,none,no,diarrhea,normal,no,cloth,images/case_0130.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0131,not eating,normal,body,once,hard,tight,ulcer,cloth,images/case_0131.jpg,Healthy,94%
+CASE-20250629-0132,less,more,mouth,once,hard,normal,no,plastic,images/case_0132.jpg,Mild Indigestion,90%
+CASE-20250629-0133,less,normal,none,once,normal,tight,ulcer,no,images/case_0133.jpg,Mild Indigestion,93%
+CASE-20250629-0134,normal,normal,none,no,hard,tight,yes,no,images/case_0134.jpg,Healthy,85%
+CASE-20250629-0135,normal,more,none,no,diarrhea,normal,yes,no,images/case_0135.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0136,not eating,normal,none,no,hard,bloated,yes,no,images/case_0136.jpg,Healthy,91%
+CASE-20250629-0137,overeating,normal,none,after eating,hard,tight,no,no,images/case_0137.jpg,Gastrointestinal Issue,92%
+CASE-20250629-0138,not eating,normal,none,frequent,diarrhea,tight,bleeding,no,images/case_0138.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0139,not eating,normal,mouth,no,normal,normal,no,bones,images/case_0139.jpg,Healthy,89%
+CASE-20250629-0140,normal,normal,none,frequent,diarrhea,tight,ulcer,no,images/case_0140.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0141,normal,normal,none,no,none,tight,no,plastic,images/case_0141.jpg,Obstruction (Foreign Body),86%
+CASE-20250629-0142,less,normal,mouth,after eating,normal,tight,bleeding,plastic,images/case_0142.jpg,Oral Injury,88%
+CASE-20250629-0143,normal,normal,none,no,hard,normal,ulcer,bones,images/case_0143.jpg,Healthy,92%
+CASE-20250629-0144,not eating,more,none,after eating,diarrhea,bloated,yes,cloth,images/case_0144.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0145,less,normal,mouth,once,hard,bloated,no,no,images/case_0145.jpg,Mild Indigestion,92%
+CASE-20250629-0146,less,normal,body,no,none,tight,yes,no,images/case_0146.jpg,Mild Indigestion,92%
+CASE-20250629-0147,less,less,body,no,none,bloated,no,bones,images/case_0147.jpg,Obstruction (Foreign Body),93%
+CASE-20250629-0148,normal,normal,none,frequent,normal,bloated,yes,no,images/case_0148.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0149,not eating,less,mouth,once,diarrhea,gurgling,no,plastic,images/case_0149.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0150,less,less,mouth,no,normal,bloated,no,bones,images/case_0150.jpg,Obstruction (Foreign Body),95%
+CASE-20250629-0151,overeating,more,none,no,hard,gurgling,no,bones,images/case_0151.jpg,Mild Indigestion,95%
+CASE-20250629-0152,less,more,urine,no,diarrhea,tight,bleeding,bones,images/case_0152.jpg,Obstruction (Foreign Body),98%
+CASE-20250629-0153,overeating,less,urine,no,hard,bloated,no,no,images/case_0153.jpg,Healthy,88%
+CASE-20250629-0154,less,more,none,after eating,normal,normal,bleeding,no,images/case_0154.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0155,not eating,less,none,no,hard,normal,no,no,images/case_0155.jpg,Healthy,98%
+CASE-20250629-0156,less,more,body,frequent,normal,normal,bleeding,unknown,images/case_0156.jpg,Gastrointestinal Issue,94%
+CASE-20250629-0157,normal,more,none,once,normal,tight,no,cloth,images/case_0157.jpg,Healthy,90%
+CASE-20250629-0158,less,more,none,frequent,hard,bloated,no,no,images/case_0158.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0159,not eating,normal,none,once,none,bloated,no,cloth,images/case_0159.jpg,Healthy,98%
+CASE-20250629-0160,normal,normal,none,no,diarrhea,tight,no,unknown,images/case_0160.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0161,less,normal,none,no,diarrhea,normal,ulcer,no,images/case_0161.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0162,less,normal,mouth,no,normal,normal,ulcer,no,images/case_0162.jpg,Oral Injury,98%
+CASE-20250629-0163,normal,more,none,no,normal,normal,bleeding,bones,images/case_0163.jpg,Healthy,96%
+CASE-20250629-0164,less,normal,body,no,normal,normal,yes,bones,images/case_0164.jpg,Mild Indigestion,86%
+CASE-20250629-0165,normal,less,mouth,no,diarrhea,normal,no,no,images/case_0165.jpg,Gastrointestinal Issue,94%
+CASE-20250629-0166,less,more,none,once,diarrhea,normal,ulcer,no,images/case_0166.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0167,overeating,more,none,no,diarrhea,gurgling,no,no,images/case_0167.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0168,normal,normal,mouth,no,diarrhea,tight,no,no,images/case_0168.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0169,not eating,normal,body,no,hard,bloated,bleeding,no,images/case_0169.jpg,Healthy,97%
+CASE-20250629-0170,overeating,normal,none,frequent,none,normal,no,no,images/case_0170.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0171,less,normal,body,no,normal,tight,bleeding,no,images/case_0171.jpg,Mild Indigestion,86%
+CASE-20250629-0172,not eating,normal,none,no,bloody,normal,no,bones,images/case_0172.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0173,overeating,more,body,frequent,normal,bloated,bleeding,bones,images/case_0173.jpg,Obstruction (Foreign Body),90%
+CASE-20250629-0174,normal,normal,none,no,hard,normal,no,no,images/case_0174.jpg,Healthy,96%
+CASE-20250629-0175,not eating,normal,urine,no,bloody,gurgling,no,bones,images/case_0175.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0176,less,more,none,no,none,bloated,no,no,images/case_0176.jpg,Mild Indigestion,88%
+CASE-20250629-0177,not eating,normal,none,once,diarrhea,bloated,ulcer,no,images/case_0177.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0178,normal,normal,none,no,normal,gurgling,no,no,images/case_0178.jpg,Mild Indigestion,93%
+CASE-20250629-0179,less,more,none,no,diarrhea,gurgling,no,unknown,images/case_0179.jpg,Gastrointestinal Issue,92%
+CASE-20250629-0180,normal,normal,none,no,hard,gurgling,bleeding,unknown,images/case_0180.jpg,Mild Indigestion,90%
+CASE-20250629-0181,less,more,mouth,no,normal,normal,bleeding,bones,images/case_0181.jpg,Oral Injury,87%
+CASE-20250629-0182,not eating,more,none,no,normal,tight,no,bones,images/case_0182.jpg,Obstruction (Foreign Body),90%
+CASE-20250629-0183,less,less,none,frequent,normal,normal,bleeding,no,images/case_0183.jpg,Gastrointestinal Issue,91%
+CASE-20250629-0184,not eating,less,none,after eating,hard,normal,yes,no,images/case_0184.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0185,not eating,more,none,after eating,diarrhea,gurgling,no,no,images/case_0185.jpg,Gastrointestinal Issue,87%
+CASE-20250629-0186,less,normal,urine,no,bloody,bloated,no,no,images/case_0186.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0187,less,more,none,no,diarrhea,bloated,no,unknown,images/case_0187.jpg,Gastrointestinal Issue,87%
+CASE-20250629-0188,normal,more,body,no,bloody,normal,bleeding,no,images/case_0188.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0189,not eating,normal,none,once,diarrhea,normal,bleeding,bones,images/case_0189.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0190,overeating,more,body,once,normal,normal,no,no,images/case_0190.jpg,Healthy,92%
+CASE-20250629-0191,less,normal,none,frequent,normal,gurgling,no,no,images/case_0191.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0192,less,more,none,no,normal,normal,no,no,images/case_0192.jpg,Mild Indigestion,91%
+CASE-20250629-0193,not eating,normal,urine,after eating,hard,gurgling,bleeding,no,images/case_0193.jpg,Gastrointestinal Issue,87%
+CASE-20250629-0194,less,more,mouth,no,normal,gurgling,yes,unknown,images/case_0194.jpg,Oral Injury,88%
+CASE-20250629-0195,less,normal,none,once,none,bloated,no,no,images/case_0195.jpg,Mild Indigestion,86%
+CASE-20250629-0196,less,less,body,frequent,diarrhea,normal,yes,no,images/case_0196.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0197,normal,normal,none,once,none,bloated,yes,no,images/case_0197.jpg,Healthy,86%
+CASE-20250629-0198,less,less,none,after eating,hard,normal,yes,no,images/case_0198.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0199,normal,more,body,once,normal,tight,no,unknown,images/case_0199.jpg,Healthy,90%
+CASE-20250629-0200,normal,less,body,no,normal,tight,yes,bones,images/case_0200.jpg,Obstruction (Foreign Body),89%
+CASE-20250629-0201,less,normal,none,no,diarrhea,normal,bleeding,cloth,images/case_0201.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0202,normal,more,urine,frequent,hard,bloated,bleeding,bones,images/case_0202.jpg,Obstruction (Foreign Body),87%
+CASE-20250629-0203,less,more,body,no,none,normal,yes,bones,images/case_0203.jpg,Mild Indigestion,88%
+CASE-20250629-0204,normal,normal,none,once,diarrhea,tight,ulcer,cloth,images/case_0204.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0205,not eating,more,mouth,once,bloody,bloated,no,unknown,images/case_0205.jpg,Gastrointestinal Issue,92%
+CASE-20250629-0206,overeating,normal,none,frequent,hard,bloated,yes,bones,images/case_0206.jpg,Obstruction (Foreign Body),88%
+CASE-20250629-0207,overeating,normal,none,after eating,bloody,tight,bleeding,bones,images/case_0207.jpg,Obstruction (Foreign Body),92%
+CASE-20250629-0208,less,normal,urine,frequent,normal,normal,yes,no,images/case_0208.jpg,Gastrointestinal Issue,91%
+CASE-20250629-0209,not eating,less,body,no,normal,bloated,no,no,images/case_0209.jpg,Healthy,89%
+CASE-20250629-0210,not eating,normal,body,no,diarrhea,normal,no,plastic,images/case_0210.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0211,normal,more,mouth,once,normal,normal,bleeding,no,images/case_0211.jpg,Oral Injury,97%
+CASE-20250629-0212,normal,less,urine,no,hard,tight,no,bones,images/case_0212.jpg,Obstruction (Foreign Body),97%
+CASE-20250629-0213,overeating,normal,mouth,after eating,normal,bloated,yes,bones,images/case_0213.jpg,Oral Injury,85%
+CASE-20250629-0214,overeating,normal,body,no,bloody,gurgling,no,no,images/case_0214.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0215,overeating,less,body,no,diarrhea,normal,ulcer,no,images/case_0215.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0216,less,more,urine,frequent,diarrhea,normal,no,no,images/case_0216.jpg,Gastrointestinal Issue,92%
+CASE-20250629-0217,less,more,none,no,normal,bloated,no,bones,images/case_0217.jpg,Obstruction (Foreign Body),95%
+CASE-20250629-0218,not eating,less,mouth,no,hard,normal,no,no,images/case_0218.jpg,Healthy,88%
+CASE-20250629-0219,normal,normal,none,no,normal,bloated,yes,no,images/case_0219.jpg,Healthy,90%
+CASE-20250629-0220,less,normal,none,no,diarrhea,bloated,bleeding,bones,images/case_0220.jpg,Obstruction (Foreign Body),89%
+CASE-20250629-0221,less,more,urine,no,normal,gurgling,no,no,images/case_0221.jpg,Mild Indigestion,94%
+CASE-20250629-0222,less,more,urine,frequent,hard,tight,bleeding,bones,images/case_0222.jpg,Obstruction (Foreign Body),94%
+CASE-20250629-0223,not eating,normal,none,frequent,normal,bloated,no,bones,images/case_0223.jpg,Obstruction (Foreign Body),93%
+CASE-20250629-0224,normal,more,none,frequent,diarrhea,bloated,bleeding,no,images/case_0224.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0225,less,normal,none,no,diarrhea,bloated,yes,no,images/case_0225.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0226,less,less,body,once,normal,normal,no,unknown,images/case_0226.jpg,Mild Indigestion,86%
+CASE-20250629-0227,overeating,more,none,no,normal,bloated,bleeding,unknown,images/case_0227.jpg,Healthy,90%
+CASE-20250629-0228,overeating,normal,body,after eating,diarrhea,bloated,yes,no,images/case_0228.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0229,not eating,normal,urine,no,normal,gurgling,bleeding,plastic,images/case_0229.jpg,Mild Indigestion,89%
+CASE-20250629-0230,less,more,none,no,normal,bloated,no,no,images/case_0230.jpg,Mild Indigestion,96%
+CASE-20250629-0231,not eating,normal,mouth,once,bloody,tight,no,no,images/case_0231.jpg,Gastrointestinal Issue,94%
+CASE-20250629-0232,normal,more,mouth,no,hard,normal,no,no,images/case_0232.jpg,Healthy,98%
+CASE-20250629-0233,not eating,normal,urine,no,bloody,bloated,yes,plastic,images/case_0233.jpg,Obstruction (Foreign Body),98%
+CASE-20250629-0234,less,normal,none,once,normal,normal,no,unknown,images/case_0234.jpg,Mild Indigestion,96%
+CASE-20250629-0235,overeating,more,none,no,bloody,gurgling,yes,plastic,images/case_0235.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0236,less,normal,none,no,diarrhea,normal,no,cloth,images/case_0236.jpg,Gastrointestinal Issue,87%
+CASE-20250629-0237,not eating,less,mouth,after eating,diarrhea,normal,no,no,images/case_0237.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0238,normal,more,none,once,none,normal,no,bones,images/case_0238.jpg,Healthy,85%
+CASE-20250629-0239,not eating,normal,body,frequent,diarrhea,bloated,bleeding,no,images/case_0239.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0240,normal,normal,body,frequent,hard,gurgling,yes,bones,images/case_0240.jpg,Gastrointestinal Issue,91%
+CASE-20250629-0241,overeating,more,body,no,diarrhea,normal,no,no,images/case_0241.jpg,Gastrointestinal Issue,92%
+CASE-20250629-0242,less,less,mouth,frequent,normal,normal,no,no,images/case_0242.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0243,normal,normal,none,after eating,diarrhea,normal,no,no,images/case_0243.jpg,Gastrointestinal Issue,91%
+CASE-20250629-0244,less,normal,mouth,after eating,normal,tight,no,bones,images/case_0244.jpg,Obstruction (Foreign Body),96%
+CASE-20250629-0245,less,normal,body,no,hard,bloated,ulcer,no,images/case_0245.jpg,Mild Indigestion,95%
+CASE-20250629-0246,overeating,more,body,no,hard,normal,no,no,images/case_0246.jpg,Healthy,95%
+CASE-20250629-0247,normal,more,none,once,diarrhea,bloated,yes,bones,images/case_0247.jpg,Obstruction (Foreign Body),92%
+CASE-20250629-0248,less,normal,mouth,no,normal,bloated,yes,no,images/case_0248.jpg,Oral Injury,93%
+CASE-20250629-0249,not eating,more,body,after eating,normal,normal,no,no,images/case_0249.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0250,normal,normal,body,no,bloody,bloated,no,bones,images/case_0250.jpg,Obstruction (Foreign Body),89%
+CASE-20250629-0251,less,less,mouth,frequent,hard,normal,no,bones,images/case_0251.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0252,less,more,none,frequent,hard,normal,ulcer,unknown,images/case_0252.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0253,overeating,normal,body,once,diarrhea,normal,ulcer,bones,images/case_0253.jpg,Gastrointestinal Issue,89%
+CASE-20250629-0254,not eating,more,none,after eating,normal,gurgling,yes,plastic,images/case_0254.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0255,not eating,less,none,once,diarrhea,tight,yes,no,images/case_0255.jpg,Gastrointestinal Issue,91%
+CASE-20250629-0256,not eating,normal,urine,frequent,diarrhea,gurgling,no,no,images/case_0256.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0257,normal,more,mouth,once,bloody,normal,yes,plastic,images/case_0257.jpg,Oral Injury,92%
+CASE-20250629-0258,less,normal,urine,no,hard,bloated,no,bones,images/case_0258.jpg,Obstruction (Foreign Body),97%
+CASE-20250629-0259,normal,normal,none,no,hard,normal,no,no,images/case_0259.jpg,Healthy,86%
+CASE-20250629-0260,normal,normal,none,no,normal,normal,no,bones,images/case_0260.jpg,Healthy,91%
+CASE-20250629-0261,normal,normal,mouth,once,hard,tight,no,no,images/case_0261.jpg,Healthy,97%
+CASE-20250629-0262,normal,less,body,after eating,diarrhea,normal,no,no,images/case_0262.jpg,Gastrointestinal Issue,89%
+CASE-20250629-0263,normal,normal,none,no,normal,tight,no,unknown,images/case_0263.jpg,Healthy,96%
+CASE-20250629-0264,less,more,none,no,normal,gurgling,no,bones,images/case_0264.jpg,Mild Indigestion,97%
+CASE-20250629-0265,not eating,normal,none,frequent,hard,bloated,no,bones,images/case_0265.jpg,Obstruction (Foreign Body),96%
+CASE-20250629-0266,normal,normal,urine,after eating,normal,bloated,no,bones,images/case_0266.jpg,Obstruction (Foreign Body),88%
+CASE-20250629-0267,less,normal,body,no,bloody,normal,ulcer,no,images/case_0267.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0268,less,less,mouth,frequent,diarrhea,normal,yes,cloth,images/case_0268.jpg,Oral Injury,97%
+CASE-20250629-0269,not eating,more,none,no,normal,normal,no,no,images/case_0269.jpg,Healthy,92%
+CASE-20250629-0270,overeating,more,none,once,bloody,bloated,yes,plastic,images/case_0270.jpg,Obstruction (Foreign Body),90%
+CASE-20250629-0271,not eating,less,mouth,after eating,normal,normal,yes,no,images/case_0271.jpg,Oral Injury,94%
+CASE-20250629-0272,normal,less,mouth,no,hard,gurgling,no,no,images/case_0272.jpg,Mild Indigestion,89%
+CASE-20250629-0273,normal,more,mouth,once,normal,normal,no,bones,images/case_0273.jpg,Healthy,96%
+CASE-20250629-0274,less,normal,none,no,diarrhea,gurgling,no,unknown,images/case_0274.jpg,Gastrointestinal Issue,87%
+CASE-20250629-0275,less,normal,body,once,normal,normal,bleeding,no,images/case_0275.jpg,Mild Indigestion,86%
+CASE-20250629-0276,less,less,none,frequent,hard,bloated,no,unknown,images/case_0276.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0277,less,more,none,no,diarrhea,tight,yes,no,images/case_0277.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0278,less,normal,mouth,no,diarrhea,normal,bleeding,no,images/case_0278.jpg,Oral Injury,97%
+CASE-20250629-0279,not eating,less,mouth,frequent,diarrhea,normal,no,no,images/case_0279.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0280,not eating,more,mouth,once,diarrhea,bloated,no,cloth,images/case_0280.jpg,Gastrointestinal Issue,94%
+CASE-20250629-0281,normal,more,body,after eating,diarrhea,bloated,no,no,images/case_0281.jpg,Gastrointestinal Issue,86%
+CASE-20250629-0282,normal,more,mouth,no,normal,normal,no,bones,images/case_0282.jpg,Healthy,96%
+CASE-20250629-0283,overeating,less,none,no,normal,normal,bleeding,bones,images/case_0283.jpg,Healthy,98%
+CASE-20250629-0284,less,normal,none,frequent,bloody,bloated,no,bones,images/case_0284.jpg,Obstruction (Foreign Body),91%
+CASE-20250629-0285,not eating,normal,none,once,hard,normal,no,no,images/case_0285.jpg,Healthy,89%
+CASE-20250629-0286,normal,more,body,frequent,diarrhea,normal,no,plastic,images/case_0286.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0287,overeating,more,body,frequent,diarrhea,normal,no,plastic,images/case_0287.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0288,not eating,normal,urine,no,normal,tight,no,unknown,images/case_0288.jpg,Healthy,97%
+CASE-20250629-0289,not eating,normal,body,once,none,bloated,no,bones,images/case_0289.jpg,Obstruction (Foreign Body),97%
+CASE-20250629-0290,normal,normal,none,no,normal,bloated,no,bones,images/case_0290.jpg,Obstruction (Foreign Body),89%
+CASE-20250629-0291,less,less,mouth,after eating,hard,normal,bleeding,no,images/case_0291.jpg,Oral Injury,85%
+CASE-20250629-0292,overeating,less,none,frequent,normal,bloated,bleeding,plastic,images/case_0292.jpg,Obstruction (Foreign Body),95%
+CASE-20250629-0293,less,normal,mouth,once,diarrhea,normal,bleeding,plastic,images/case_0293.jpg,Oral Injury,91%
+CASE-20250629-0294,less,normal,urine,no,bloody,normal,no,plastic,images/case_0294.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0295,normal,less,mouth,once,none,tight,no,unknown,images/case_0295.jpg,Healthy,98%
+CASE-20250629-0296,normal,normal,body,no,diarrhea,bloated,no,no,images/case_0296.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0297,not eating,normal,mouth,frequent,normal,gurgling,no,no,images/case_0297.jpg,Gastrointestinal Issue,91%
+CASE-20250629-0298,normal,more,none,once,normal,gurgling,no,bones,images/case_0298.jpg,Mild Indigestion,89%
+CASE-20250629-0299,normal,more,mouth,no,diarrhea,bloated,bleeding,no,images/case_0299.jpg,Oral Injury,86%
+CASE-20250629-0300,not eating,normal,mouth,no,normal,bloated,no,bones,images/case_0300.jpg,Obstruction (Foreign Body),98%
+CASE-20250629-0301,normal,less,mouth,no,normal,normal,bleeding,no,images/case_0301.jpg,Oral Injury,90%
+CASE-20250629-0302,not eating,normal,body,frequent,normal,gurgling,no,no,images/case_0302.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0303,less,normal,none,no,hard,gurgling,yes,no,images/case_0303.jpg,Mild Indigestion,88%
+CASE-20250629-0304,normal,normal,body,once,diarrhea,gurgling,no,no,images/case_0304.jpg,Gastrointestinal Issue,89%
+CASE-20250629-0305,less,normal,mouth,frequent,normal,gurgling,no,cloth,images/case_0305.jpg,Gastrointestinal Issue,89%
+CASE-20250629-0306,normal,more,none,no,hard,tight,bleeding,no,images/case_0306.jpg,Healthy,91%
+CASE-20250629-0307,normal,more,mouth,once,bloody,gurgling,ulcer,no,images/case_0307.jpg,Oral Injury,98%
+CASE-20250629-0308,not eating,normal,mouth,no,diarrhea,gurgling,no,bones,images/case_0308.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0309,normal,normal,none,frequent,diarrhea,bloated,yes,no,images/case_0309.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0310,less,more,mouth,no,normal,normal,ulcer,unknown,images/case_0310.jpg,Oral Injury,87%
+CASE-20250629-0311,less,normal,mouth,frequent,hard,normal,yes,plastic,images/case_0311.jpg,Oral Injury,98%
+CASE-20250629-0312,normal,normal,urine,no,diarrhea,normal,yes,bones,images/case_0312.jpg,Gastrointestinal Issue,87%
+CASE-20250629-0313,normal,more,mouth,no,bloody,bloated,bleeding,bones,images/case_0313.jpg,Oral Injury,87%
+CASE-20250629-0314,less,more,body,frequent,normal,tight,no,no,images/case_0314.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0315,normal,more,mouth,no,diarrhea,normal,no,bones,images/case_0315.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0316,normal,more,body,once,normal,tight,no,cloth,images/case_0316.jpg,Healthy,85%
+CASE-20250629-0317,normal,more,none,no,bloody,tight,yes,unknown,images/case_0317.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0318,less,normal,none,after eating,normal,tight,yes,no,images/case_0318.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0319,overeating,normal,body,after eating,bloody,normal,no,no,images/case_0319.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0320,less,normal,mouth,no,normal,tight,bleeding,no,images/case_0320.jpg,Oral Injury,90%
+CASE-20250629-0321,less,more,body,no,none,tight,no,no,images/case_0321.jpg,Mild Indigestion,91%
+CASE-20250629-0322,normal,more,mouth,once,normal,normal,bleeding,no,images/case_0322.jpg,Oral Injury,96%
+CASE-20250629-0323,not eating,normal,mouth,no,diarrhea,normal,ulcer,bones,images/case_0323.jpg,Oral Injury,86%
+CASE-20250629-0324,normal,normal,body,no,none,bloated,bleeding,bones,images/case_0324.jpg,Obstruction (Foreign Body),93%
+CASE-20250629-0325,normal,less,none,once,diarrhea,gurgling,no,no,images/case_0325.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0326,overeating,normal,body,no,diarrhea,normal,ulcer,no,images/case_0326.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0327,less,normal,none,no,diarrhea,bloated,ulcer,no,images/case_0327.jpg,Gastrointestinal Issue,89%
+CASE-20250629-0328,less,less,none,frequent,normal,bloated,yes,no,images/case_0328.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0329,less,normal,none,no,diarrhea,bloated,no,unknown,images/case_0329.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0330,overeating,less,mouth,once,normal,normal,bleeding,no,images/case_0330.jpg,Oral Injury,85%
+CASE-20250629-0331,not eating,less,none,frequent,diarrhea,bloated,yes,bones,images/case_0331.jpg,Obstruction (Foreign Body),89%
+CASE-20250629-0332,overeating,normal,urine,no,hard,tight,no,cloth,images/case_0332.jpg,Healthy,97%
+CASE-20250629-0333,less,normal,mouth,no,diarrhea,tight,no,no,images/case_0333.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0334,less,normal,body,no,diarrhea,normal,yes,bones,images/case_0334.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0335,normal,normal,mouth,no,normal,normal,no,cloth,images/case_0335.jpg,Healthy,93%
+CASE-20250629-0336,normal,less,mouth,no,diarrhea,bloated,no,plastic,images/case_0336.jpg,Obstruction (Foreign Body),90%
+CASE-20250629-0337,overeating,more,none,no,normal,normal,bleeding,plastic,images/case_0337.jpg,Healthy,85%
+CASE-20250629-0338,not eating,more,none,once,normal,normal,no,no,images/case_0338.jpg,Healthy,93%
+CASE-20250629-0339,not eating,less,none,after eating,normal,tight,bleeding,no,images/case_0339.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0340,overeating,normal,none,no,hard,normal,yes,bones,images/case_0340.jpg,Healthy,90%
+CASE-20250629-0341,overeating,more,mouth,no,bloody,tight,no,no,images/case_0341.jpg,Gastrointestinal Issue,92%
+CASE-20250629-0342,normal,normal,mouth,no,diarrhea,normal,yes,plastic,images/case_0342.jpg,Oral Injury,90%
+CASE-20250629-0343,not eating,less,body,no,normal,bloated,ulcer,plastic,images/case_0343.jpg,Obstruction (Foreign Body),98%
+CASE-20250629-0344,less,normal,none,frequent,hard,bloated,no,no,images/case_0344.jpg,Gastrointestinal Issue,87%
+CASE-20250629-0345,not eating,normal,mouth,no,normal,bloated,yes,cloth,images/case_0345.jpg,Oral Injury,94%
+CASE-20250629-0346,not eating,normal,mouth,no,normal,bloated,no,plastic,images/case_0346.jpg,Obstruction (Foreign Body),96%
+CASE-20250629-0347,overeating,normal,urine,after eating,normal,bloated,ulcer,unknown,images/case_0347.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0348,less,normal,mouth,no,normal,normal,no,bones,images/case_0348.jpg,Mild Indigestion,86%
+CASE-20250629-0349,not eating,more,body,no,normal,normal,yes,no,images/case_0349.jpg,Healthy,97%
+CASE-20250629-0350,normal,normal,none,frequent,bloody,tight,no,no,images/case_0350.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0351,less,less,body,once,hard,normal,no,plastic,images/case_0351.jpg,Mild Indigestion,85%
+CASE-20250629-0352,normal,normal,urine,no,normal,normal,bleeding,bones,images/case_0352.jpg,Healthy,86%
+CASE-20250629-0353,less,less,body,frequent,diarrhea,bloated,yes,no,images/case_0353.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0354,normal,normal,none,once,hard,tight,no,no,images/case_0354.jpg,Healthy,88%
+CASE-20250629-0355,normal,normal,mouth,no,normal,normal,no,cloth,images/case_0355.jpg,Healthy,95%
+CASE-20250629-0356,less,normal,none,no,normal,normal,bleeding,no,images/case_0356.jpg,Mild Indigestion,91%
+CASE-20250629-0357,less,less,none,once,diarrhea,normal,no,no,images/case_0357.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0358,normal,more,none,no,normal,tight,yes,no,images/case_0358.jpg,Healthy,90%
+CASE-20250629-0359,not eating,normal,body,no,normal,normal,yes,unknown,images/case_0359.jpg,Healthy,95%
+CASE-20250629-0360,not eating,more,body,no,normal,tight,bleeding,no,images/case_0360.jpg,Healthy,93%
+CASE-20250629-0361,not eating,more,mouth,no,hard,normal,ulcer,unknown,images/case_0361.jpg,Oral Injury,97%
+CASE-20250629-0362,normal,normal,none,once,normal,tight,no,bones,images/case_0362.jpg,Obstruction (Foreign Body),90%
+CASE-20250629-0363,overeating,less,none,no,diarrhea,normal,no,no,images/case_0363.jpg,Gastrointestinal Issue,98%
+CASE-20250629-0364,normal,more,mouth,frequent,normal,normal,yes,bones,images/case_0364.jpg,Oral Injury,86%
+CASE-20250629-0365,overeating,more,none,no,diarrhea,normal,no,no,images/case_0365.jpg,Gastrointestinal Issue,92%
+CASE-20250629-0366,less,more,none,no,diarrhea,bloated,no,no,images/case_0366.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0367,less,normal,mouth,no,diarrhea,normal,bleeding,no,images/case_0367.jpg,Oral Injury,98%
+CASE-20250629-0368,less,more,none,frequent,normal,gurgling,no,cloth,images/case_0368.jpg,Gastrointestinal Issue,89%
+CASE-20250629-0369,not eating,more,none,no,bloody,normal,no,no,images/case_0369.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0370,not eating,more,none,no,diarrhea,normal,bleeding,cloth,images/case_0370.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0371,normal,less,none,no,normal,normal,no,no,images/case_0371.jpg,Healthy,90%
+CASE-20250629-0372,not eating,more,mouth,no,normal,normal,yes,no,images/case_0372.jpg,Oral Injury,98%
+CASE-20250629-0373,less,more,none,frequent,normal,tight,no,no,images/case_0373.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0374,normal,more,urine,frequent,hard,bloated,no,no,images/case_0374.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0375,not eating,less,mouth,no,normal,normal,bleeding,no,images/case_0375.jpg,Oral Injury,94%
+CASE-20250629-0376,not eating,normal,urine,once,diarrhea,normal,no,no,images/case_0376.jpg,Gastrointestinal Issue,92%
+CASE-20250629-0377,less,more,mouth,once,normal,gurgling,ulcer,cloth,images/case_0377.jpg,Oral Injury,93%
+CASE-20250629-0378,less,more,none,no,normal,gurgling,yes,cloth,images/case_0378.jpg,Mild Indigestion,89%
+CASE-20250629-0379,less,less,mouth,no,diarrhea,normal,no,cloth,images/case_0379.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0380,less,more,mouth,frequent,hard,gurgling,no,no,images/case_0380.jpg,Gastrointestinal Issue,91%
+CASE-20250629-0381,not eating,more,urine,frequent,normal,bloated,yes,bones,images/case_0381.jpg,Obstruction (Foreign Body),92%
+CASE-20250629-0382,overeating,more,mouth,frequent,none,tight,no,no,images/case_0382.jpg,Gastrointestinal Issue,87%
+CASE-20250629-0383,not eating,more,mouth,after eating,bloody,tight,yes,no,images/case_0383.jpg,Oral Injury,88%
+CASE-20250629-0384,not eating,normal,body,no,normal,normal,bleeding,no,images/case_0384.jpg,Healthy,98%
+CASE-20250629-0385,less,more,mouth,no,normal,normal,yes,no,images/case_0385.jpg,Oral Injury,91%
+CASE-20250629-0386,normal,less,none,no,diarrhea,bloated,ulcer,no,images/case_0386.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0387,not eating,normal,none,no,bloody,normal,no,no,images/case_0387.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0388,not eating,normal,body,no,hard,normal,yes,bones,images/case_0388.jpg,Healthy,91%
+CASE-20250629-0389,less,more,none,once,hard,gurgling,bleeding,plastic,images/case_0389.jpg,Mild Indigestion,93%
+CASE-20250629-0390,normal,more,mouth,no,hard,normal,no,no,images/case_0390.jpg,Healthy,94%
+CASE-20250629-0391,less,normal,none,after eating,diarrhea,bloated,yes,no,images/case_0391.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0392,overeating,normal,body,no,normal,gurgling,ulcer,no,images/case_0392.jpg,Mild Indigestion,88%
+CASE-20250629-0393,normal,less,none,no,diarrhea,normal,bleeding,plastic,images/case_0393.jpg,Gastrointestinal Issue,91%
+CASE-20250629-0394,not eating,normal,mouth,no,bloody,bloated,yes,no,images/case_0394.jpg,Oral Injury,96%
+CASE-20250629-0395,normal,normal,none,no,hard,normal,yes,no,images/case_0395.jpg,Healthy,91%
+CASE-20250629-0396,less,more,none,once,normal,tight,no,bones,images/case_0396.jpg,Obstruction (Foreign Body),86%
+CASE-20250629-0397,normal,less,mouth,once,hard,tight,ulcer,no,images/case_0397.jpg,Oral Injury,91%
+CASE-20250629-0398,normal,normal,mouth,no,bloody,normal,no,bones,images/case_0398.jpg,Gastrointestinal Issue,86%
+CASE-20250629-0399,not eating,more,none,no,diarrhea,bloated,no,no,images/case_0399.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0400,less,less,none,no,hard,tight,bleeding,no,images/case_0400.jpg,Mild Indigestion,95%
+CASE-20250629-0401,less,more,none,frequent,normal,tight,yes,no,images/case_0401.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0402,not eating,less,none,frequent,diarrhea,normal,no,no,images/case_0402.jpg,Gastrointestinal Issue,92%
+CASE-20250629-0403,normal,normal,body,frequent,hard,tight,no,bones,images/case_0403.jpg,Obstruction (Foreign Body),85%
+CASE-20250629-0404,overeating,less,none,after eating,diarrhea,bloated,no,bones,images/case_0404.jpg,Obstruction (Foreign Body),97%
+CASE-20250629-0405,less,normal,mouth,frequent,bloody,normal,ulcer,no,images/case_0405.jpg,Oral Injury,91%
+CASE-20250629-0406,less,normal,mouth,no,none,bloated,bleeding,bones,images/case_0406.jpg,Oral Injury,88%
+CASE-20250629-0407,overeating,more,none,once,hard,normal,yes,no,images/case_0407.jpg,Healthy,90%
+CASE-20250629-0408,less,more,none,frequent,none,bloated,no,unknown,images/case_0408.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0409,not eating,less,body,no,diarrhea,normal,ulcer,no,images/case_0409.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0410,less,normal,body,no,diarrhea,bloated,no,no,images/case_0410.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0411,normal,more,mouth,no,diarrhea,bloated,no,no,images/case_0411.jpg,Gastrointestinal Issue,94%
+CASE-20250629-0412,overeating,more,body,once,hard,bloated,no,cloth,images/case_0412.jpg,Healthy,98%
+CASE-20250629-0413,normal,more,mouth,once,diarrhea,bloated,bleeding,no,images/case_0413.jpg,Oral Injury,97%
+CASE-20250629-0414,less,normal,none,once,hard,bloated,no,no,images/case_0414.jpg,Mild Indigestion,87%
+CASE-20250629-0415,less,less,body,no,normal,normal,no,cloth,images/case_0415.jpg,Mild Indigestion,88%
+CASE-20250629-0416,less,less,mouth,no,diarrhea,gurgling,bleeding,bones,images/case_0416.jpg,Oral Injury,97%
+CASE-20250629-0417,not eating,more,mouth,once,bloody,normal,bleeding,bones,images/case_0417.jpg,Oral Injury,91%
+CASE-20250629-0418,not eating,more,mouth,after eating,normal,bloated,bleeding,no,images/case_0418.jpg,Oral Injury,91%
+CASE-20250629-0419,less,more,none,frequent,diarrhea,bloated,yes,no,images/case_0419.jpg,Gastrointestinal Issue,91%
+CASE-20250629-0420,overeating,less,none,no,diarrhea,bloated,bleeding,no,images/case_0420.jpg,Gastrointestinal Issue,96%
+CASE-20250629-0421,less,normal,body,once,normal,normal,bleeding,bones,images/case_0421.jpg,Mild Indigestion,95%
+CASE-20250629-0422,normal,more,urine,no,diarrhea,bloated,bleeding,plastic,images/case_0422.jpg,Obstruction (Foreign Body),93%
+CASE-20250629-0423,less,more,mouth,no,hard,tight,no,cloth,images/case_0423.jpg,Mild Indigestion,97%
+CASE-20250629-0424,normal,normal,none,no,normal,normal,bleeding,unknown,images/case_0424.jpg,Healthy,95%
+CASE-20250629-0425,normal,less,mouth,no,hard,normal,bleeding,no,images/case_0425.jpg,Oral Injury,98%
+CASE-20250629-0426,less,more,none,once,diarrhea,bloated,bleeding,bones,images/case_0426.jpg,Obstruction (Foreign Body),96%
+CASE-20250629-0427,less,less,none,after eating,bloody,normal,yes,no,images/case_0427.jpg,Gastrointestinal Issue,89%
+CASE-20250629-0428,normal,less,body,no,normal,bloated,bleeding,no,images/case_0428.jpg,Healthy,94%
+CASE-20250629-0429,less,more,body,after eating,normal,normal,yes,no,images/case_0429.jpg,Gastrointestinal Issue,87%
+CASE-20250629-0430,not eating,normal,none,no,normal,normal,bleeding,no,images/case_0430.jpg,Healthy,92%
+CASE-20250629-0431,not eating,normal,none,no,normal,gurgling,yes,bones,images/case_0431.jpg,Mild Indigestion,92%
+CASE-20250629-0432,not eating,more,none,frequent,diarrhea,gurgling,yes,plastic,images/case_0432.jpg,Gastrointestinal Issue,87%
+CASE-20250629-0433,less,more,none,no,normal,normal,no,no,images/case_0433.jpg,Mild Indigestion,97%
+CASE-20250629-0434,less,more,mouth,frequent,hard,normal,no,no,images/case_0434.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0435,less,more,urine,once,normal,gurgling,ulcer,no,images/case_0435.jpg,Mild Indigestion,93%
+CASE-20250629-0436,not eating,normal,mouth,frequent,diarrhea,bloated,no,no,images/case_0436.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0437,normal,more,urine,no,bloody,bloated,no,no,images/case_0437.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0438,less,normal,mouth,frequent,normal,tight,bleeding,plastic,images/case_0438.jpg,Oral Injury,91%
+CASE-20250629-0439,less,less,body,no,diarrhea,normal,no,no,images/case_0439.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0440,normal,normal,body,after eating,diarrhea,normal,no,no,images/case_0440.jpg,Gastrointestinal Issue,91%
+CASE-20250629-0441,less,more,mouth,once,hard,bloated,bleeding,no,images/case_0441.jpg,Oral Injury,93%
+CASE-20250629-0442,normal,less,none,no,hard,normal,no,bones,images/case_0442.jpg,Healthy,92%
+CASE-20250629-0443,normal,normal,body,frequent,none,normal,yes,no,images/case_0443.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0444,not eating,more,urine,no,none,normal,no,bones,images/case_0444.jpg,Healthy,91%
+CASE-20250629-0445,less,less,none,frequent,none,normal,no,bones,images/case_0445.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0446,normal,normal,mouth,no,normal,bloated,yes,no,images/case_0446.jpg,Oral Injury,97%
+CASE-20250629-0447,overeating,less,mouth,once,normal,normal,no,bones,images/case_0447.jpg,Healthy,92%
+CASE-20250629-0448,overeating,normal,mouth,no,normal,normal,no,no,images/case_0448.jpg,Healthy,90%
+CASE-20250629-0449,less,normal,mouth,once,diarrhea,normal,no,no,images/case_0449.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0450,not eating,more,mouth,no,normal,bloated,no,no,images/case_0450.jpg,Healthy,92%
+CASE-20250629-0451,less,normal,mouth,no,diarrhea,tight,bleeding,no,images/case_0451.jpg,Oral Injury,93%
+CASE-20250629-0452,normal,more,mouth,frequent,none,tight,yes,plastic,images/case_0452.jpg,Oral Injury,94%
+CASE-20250629-0453,less,more,body,once,diarrhea,gurgling,no,plastic,images/case_0453.jpg,Gastrointestinal Issue,90%
+CASE-20250629-0454,less,less,mouth,frequent,normal,bloated,no,no,images/case_0454.jpg,Gastrointestinal Issue,85%
+CASE-20250629-0455,less,less,body,once,normal,bloated,no,no,images/case_0455.jpg,Mild Indigestion,94%
+CASE-20250629-0456,less,less,body,no,normal,normal,no,no,images/case_0456.jpg,Mild Indigestion,90%
+CASE-20250629-0457,normal,more,mouth,frequent,diarrhea,gurgling,bleeding,no,images/case_0457.jpg,Oral Injury,95%
+CASE-20250629-0458,less,more,mouth,frequent,none,normal,yes,no,images/case_0458.jpg,Oral Injury,95%
+CASE-20250629-0459,less,more,body,no,normal,gurgling,no,no,images/case_0459.jpg,Mild Indigestion,98%
+CASE-20250629-0460,not eating,more,mouth,once,diarrhea,normal,no,no,images/case_0460.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0461,normal,normal,none,once,hard,bloated,no,no,images/case_0461.jpg,Healthy,86%
+CASE-20250629-0462,less,more,none,no,none,normal,no,bones,images/case_0462.jpg,Mild Indigestion,87%
+CASE-20250629-0463,normal,more,body,no,normal,gurgling,yes,no,images/case_0463.jpg,Mild Indigestion,94%
+CASE-20250629-0464,less,less,body,frequent,bloody,normal,yes,no,images/case_0464.jpg,Gastrointestinal Issue,92%
+CASE-20250629-0465,normal,less,mouth,frequent,none,normal,yes,no,images/case_0465.jpg,Oral Injury,96%
+CASE-20250629-0466,less,less,mouth,no,diarrhea,normal,no,no,images/case_0466.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0467,less,less,mouth,no,none,bloated,bleeding,no,images/case_0467.jpg,Oral Injury,97%
+CASE-20250629-0468,normal,more,none,once,none,tight,bleeding,bones,images/case_0468.jpg,Obstruction (Foreign Body),93%
+CASE-20250629-0469,less,less,mouth,no,bloody,bloated,bleeding,no,images/case_0469.jpg,Oral Injury,97%
+CASE-20250629-0470,not eating,more,mouth,no,normal,bloated,no,cloth,images/case_0470.jpg,Healthy,89%
+CASE-20250629-0471,less,more,none,no,hard,normal,yes,no,images/case_0471.jpg,Mild Indigestion,91%
+CASE-20250629-0472,less,more,none,no,normal,bloated,no,cloth,images/case_0472.jpg,Mild Indigestion,91%
+CASE-20250629-0473,less,more,urine,no,normal,bloated,yes,no,images/case_0473.jpg,Mild Indigestion,93%
+CASE-20250629-0474,less,normal,none,no,hard,tight,bleeding,bones,images/case_0474.jpg,Obstruction (Foreign Body),96%
+CASE-20250629-0475,normal,less,urine,no,diarrhea,tight,bleeding,bones,images/case_0475.jpg,Obstruction (Foreign Body),95%
+CASE-20250629-0476,not eating,normal,urine,no,normal,normal,ulcer,no,images/case_0476.jpg,Healthy,86%
+CASE-20250629-0477,normal,normal,mouth,frequent,bloody,normal,yes,no,images/case_0477.jpg,Oral Injury,94%
+CASE-20250629-0478,normal,more,none,no,normal,tight,ulcer,no,images/case_0478.jpg,Healthy,88%
+CASE-20250629-0479,normal,more,mouth,no,normal,normal,no,no,images/case_0479.jpg,Healthy,87%
+CASE-20250629-0480,normal,normal,none,once,diarrhea,normal,no,bones,images/case_0480.jpg,Gastrointestinal Issue,86%
+CASE-20250629-0481,less,more,mouth,once,normal,tight,no,unknown,images/case_0481.jpg,Mild Indigestion,92%
+CASE-20250629-0482,overeating,more,none,no,normal,normal,no,unknown,images/case_0482.jpg,Healthy,97%
+CASE-20250629-0483,less,normal,mouth,frequent,normal,normal,no,no,images/case_0483.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0484,not eating,less,mouth,no,diarrhea,normal,no,no,images/case_0484.jpg,Gastrointestinal Issue,95%
+CASE-20250629-0485,not eating,normal,mouth,frequent,diarrhea,normal,yes,bones,images/case_0485.jpg,Oral Injury,89%
+CASE-20250629-0486,normal,normal,mouth,frequent,normal,gurgling,no,no,images/case_0486.jpg,Gastrointestinal Issue,94%
+CASE-20250629-0487,normal,less,mouth,after eating,diarrhea,normal,bleeding,cloth,images/case_0487.jpg,Oral Injury,88%
+CASE-20250629-0488,normal,less,body,no,hard,normal,no,unknown,images/case_0488.jpg,Healthy,92%
+CASE-20250629-0489,less,more,mouth,no,diarrhea,bloated,no,unknown,images/case_0489.jpg,Gastrointestinal Issue,94%
+CASE-20250629-0490,not eating,more,urine,after eating,normal,normal,yes,no,images/case_0490.jpg,Gastrointestinal Issue,97%
+CASE-20250629-0491,less,less,none,no,none,tight,no,no,images/case_0491.jpg,Mild Indigestion,93%
+CASE-20250629-0492,less,more,none,no,diarrhea,normal,yes,no,images/case_0492.jpg,Gastrointestinal Issue,93%
+CASE-20250629-0493,normal,normal,urine,no,normal,normal,no,plastic,images/case_0493.jpg,Healthy,90%
+CASE-20250629-0494,not eating,normal,none,no,diarrhea,normal,no,no,images/case_0494.jpg,Gastrointestinal Issue,88%
+CASE-20250629-0495,less,less,none,frequent,hard,bloated,no,no,images/case_0495.jpg,Gastrointestinal Issue,87%
+CASE-20250629-0496,overeating,less,mouth,frequent,hard,normal,yes,bones,images/case_0496.jpg,Oral Injury,91%
+CASE-20250629-0497,normal,normal,none,no,none,normal,bleeding,no,images/case_0497.jpg,Healthy,90%
+CASE-20250629-0498,less,less,none,no,normal,tight,ulcer,no,images/case_0498.jpg,Mild Indigestion,94%
+CASE-20250629-0499,less,more,urine,no,normal,bloated,bleeding,no,images/case_0499.jpg,Mild Indigestion,86%
+CASE-20250629-0500,less,normal,mouth,no,normal,tight,no,bones,images/case_0500.jpg,Obstruction (Foreign Body),94%

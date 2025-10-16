@@ -1,0 +1,17 @@
+{
+  "case_id": "CASE-20251010-094403-ed256d",
+  "timestamp": "2025-10-10 09:44:03",
+  "symptoms": {
+    "eating_behavior": "less",
+    "water_intake": "normal",
+    "bad_smell": "mouth",
+    "vomiting": "frequent",
+    "stool_condition": "hard",
+    "stomach_state": "bloated",
+    "mouth_injury": "bleeding",
+    "ingestion_history": "plastic"
+  },
+  "image_path": "",
+  "predicted_diagnosis": "Oral Injury",
+  "confidence_score": "61.00%"
+}
